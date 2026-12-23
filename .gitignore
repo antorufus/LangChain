@@ -22,3 +22,7 @@ build/
 
 # OS files
 .DS_Store
+
+documents/
+faiss_pdf_index/
+faiss_index/
